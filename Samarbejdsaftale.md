@@ -5,7 +5,7 @@
 |---|---|---|---|
 | Mads |  | |  |
 | Frederik  |  | |  |
-| Mathias  | Ny viden omkring programmering samt arbejdsprocessen bag | Mellem til Høj | Mangelfuld aflevering |
+| Mathias  | Ny viden omkring programmering samt arbejdsprocessen bag | Mellem til Høj | Mangefuldt produkt og knaster i samarbejdet |
 | Patrick |  | |  |
 | Jacob |  |  |  |
 | Jonas  | | |  |
