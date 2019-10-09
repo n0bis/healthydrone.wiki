@@ -17,6 +17,7 @@
 ## Kommunikation og værktøjer
 * Facebook
 * Tidsplan
+* Discord
 * GitHub (bl.a. logbog)
 * [Trello](https://trello.com/b/aTdqX72O/semesterproject-2) (Kanban)
 * Slack
@@ -41,6 +42,7 @@
 ## Mødesteder / mødetider
 Gruppens faste mødested er gruppelokalet/universitetet. <br/>
 * Skal lokation for et møde ændres, skal **alle** være enige (hver person kan nedlægge veto)
+* Fast mødetidspunkt er hver Onsdag kl 10
 * Mødetider aftales af gruppen
   * Faste mødetider kan aftales når nødvendigt
   * Forsøges planlagt ugen før
