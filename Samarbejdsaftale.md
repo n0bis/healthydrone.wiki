@@ -8,7 +8,7 @@
 | Mathias  | Ny viden omkring programmering samt arbejdsprocessen bag | Mellem til Høj | Mangefuldt produkt og knaster i samarbejdet |
 | Patrick |  | |  |
 | Jacob |  |  |  |
-| Jonas  | | |  |
+| Jonas  |Programmeringsevner, samt fuld forståelse for processen fra start til slut |Mellem til høj |Dårlig rapport og dårlig forståelse for programmet  |
 
 ## Fællesgruppearbejde
 * Fælles gruppearbejde skal fokusere på effektivitet fremfor indsats
