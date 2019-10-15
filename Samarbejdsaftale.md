@@ -3,7 +3,7 @@
 
 | Hvem  | Udbytte  | Indsats  | Fiasko  |
 |---|---|---|---|
-| Mads |  | |  |
+| Mads | At have en balance mellem process, rapport og produkt | Høj | En dårlig rapport og et haltende produkt |
 | Frederik  | Arbejde med ReactJS og API | Mellem til Høj | Produktet lever ikke op til gruppens forventninger |
 | Mathias  | Ny viden omkring programmering samt arbejdsprocessen bag | Mellem til Høj | Mangefuldt produkt og knaster i samarbejdet |
 | Patrick |  | |  |
