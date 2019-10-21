@@ -6,7 +6,7 @@
 | Mads | At have en balance mellem process, rapport og produkt | Høj | En dårlig rapport og et haltende produkt |
 | Frederik  | Arbejde med ReactJS og API | Mellem til Høj | Produktet lever ikke op til gruppens forventninger |
 | Mathias  | Ny viden omkring programmering samt arbejdsprocessen bag | Mellem til Høj | Mangefuldt produkt og knaster i samarbejdet |
-| Patrick |  | |  |
+| Patrick | Programmeringsevner på backend, Android Studio og process | Mellem til Høj | Utilfredshed med produktet i gruppen |
 | Jacob | Arbejde i og forstå ReactJS og API | Mellem til høj | hvis mit produkt ikke lever op til gruppens forventninger|
 | Jonas  |Programmeringsevner, samt fuld forståelse for processen fra start til slut |Mellem til høj |Dårlig rapport og dårlig forståelse for programmet  |
 
